@@ -1,0 +1,91 @@
+body {
+            background-color: rgb(240, 240, 240);
+            margin: 20px;
+
+        .title {
+            color: rgb(0, 0, 0);
+            text-align: center;
+            font-family: Arial, sans-serif;
+            font-style: italic;
+            background-color:rgb(163, 207, 245); 
+            padding: 10px;
+            margin-inline: 400px;
+            border-radius: 8px;
+            border: 1px solid #ccc;
+            border-radius: 50px;
+        }
+
+        .tour {
+            color: rgb(0, 0, 0);
+            font-family: Arial, sans-serif;
+            font-style: italic;
+            background-color: navajowhite; 
+            padding: 10px;
+            /* max-width: 300px; */
+            margin-inline: 450px;
+            text-align: center;
+            color: rgb(0, 0, 0);
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.1);
+            text-transform: uppercase;
+        }
+        p {
+            font-family: 'Times New Roman', Times, serif;
+            line-height: 1.6;
+            text-align: justify;
+        }
+
+        .flex {
+            display: flex;
+            gap: 20px;
+        }
+        .right {
+            text-align: justify;
+            margin-right: 15px;
+        }
+        .left {
+            text-align: justify;
+            margin-left: 15px;
+        }
+        
+        .image-section {
+            margin-top: 20px;
+            display:flex;
+            width: 500px;
+            height: 300px;
+        }
+        .footer {
+            text-align: center;
+            margin: 5px;
+            font-family: Arial, sans-serif;
+            font-size: 14px;
+            text-decoration: none;
+            color: gray;
+        }
+        a {
+            text-decoration: none;
+            color: blue;
+        }
+        button {
+            background-color: rgb(177, 177, 255);
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            
+        }
+
+        button:hover {
+            background-color: rgb(104, 104, 255);
+        }
+
+        hr {
+            margin-top: 20px;
+            border: 1px solid #ccc;
+            width: 100%;}
+        #sayim { color: gray;
+        text-decoration: none;}
+        
+}
